@@ -1,0 +1,93 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Software Skills Academy</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Software Skills Academy</h1>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#courses">Courses</a>
+            <a href="#about">About</a>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <h2>Learn Software Skills in many place </h2>
+        <p>Improve your skills and build your career.</p>
+        <button onclick="showMessage()">Start Learning  and grow fast </button>
+    </section>
+
+    <section class="courses" id="courses">
+        <h2>Our Learning Courses</h2>
+
+        <div class="course-container">
+
+            <div class="card">
+                <h3>HTML & CSS</h3>
+                <p>Learn website design and development.</p>
+                <button onclick="learn('HTML & CSS')">
+                    Learn More
+                </button>
+            </div>
+
+            <div class="card">
+                <h3>JavaScript</h3>
+                <p>Learn programming and web development.</p>
+                <button onclick="learn('JavaScript')">
+                    Learn More
+                </button>
+            </div>
+
+            <div class="card">
+                <h3>Python</h3>
+                <p>Learn Python programming from basics.</p>
+                <button onclick="learn('Python')">
+                    Learn More
+                </button>
+            </div>
+
+            <div class="card">
+                <h3>Java</h3>
+                <p>Learn object-oriented programming.</p>
+                <button onclick="learn('Java')">
+                    Learn More
+                </button>
+            </div>
+
+            <div class="card">
+                <h3>SQL</h3>
+                <p>Learn database management and queries.</p>
+                <button onclick="learn('SQL')">
+                    Learn More
+                </button>
+            </div>
+
+            <div class="card">
+                <h3>Git & GitHub</h3>
+                <p>Learn version control and collaboration.</p>
+                <button onclick="learn('Git & GitHub')">
+                    Learn More
+                </button>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="about">
+        <h2>About Us</h2>
+        <p>Our goal is to help students learn software skills
+           and prepare for IT careers.</p>
+    </section>
+
+    <footer>
+        <p> 2026 Software Skills Academy</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

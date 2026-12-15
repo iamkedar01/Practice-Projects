@@ -1,0 +1,74 @@
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f6f9;
+    text-align: center;
+}
+
+header {
+    background: #172554;
+    color: rgb(220, 12, 186);
+    padding: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+}
+
+.hero {
+    background: #dbeafe;
+    padding: 60px 20px;
+}
+
+button {
+    background: #6b3d7f;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #1e40af;
+}
+
+.courses {
+    padding: 30px;
+}
+
+.course-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.card {
+    background: rgb(126, 179, 222);
+    width: 220px;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px #ccc;
+}
+
+.card h3 {
+    color: #172554;
+}
+
+#about {
+    background: white;
+    padding: 30px;
+}
+
+footer {
+    background: #e17272;
+    color: white;
+    padding: 15px;
+}
+
+
+/* css is waste of time  to learn  very days and make you works when you use ai
