@@ -1,1 +1,3 @@
 Learning the git and github with hands on experience 
+
+today i made my PR  perfectly now next i will slove next problems
